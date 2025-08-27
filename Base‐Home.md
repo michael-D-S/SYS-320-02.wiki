@@ -1,8 +1,0 @@
-Home page for all things SYS-320:
-
-Contains
-* Scripts: 
-* Research: 
-* Sources: 
-* [Assignment's](https://github.com/michael-D-S/SYS-320-01/wiki/Assignment's)
-* Assessment Prep: 
