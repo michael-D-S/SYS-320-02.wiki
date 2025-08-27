@@ -4,4 +4,4 @@ Contains
 * [Scripts](https://github.com/michael-D-S/SYS-320-01/wiki/Scripts) 
 * [Research/Sources](https://github.com/michael-D-S/SYS-320-01/wiki/Research)
 * [Assessment Prep](https://github.com/michael-D-S/SYS-320-01/wiki/Assessment-Prep)
-* [Labs](url)
+* [Labs](https://github.com/michael-D-S/SYS-320-01/wiki/Labs)
