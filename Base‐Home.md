@@ -4,5 +4,5 @@ Contains
 * Scripts: 
 * Research: 
 * Sources: 
-* Assignment's: 
+* [Assignment's](https://github.com/michael-D-S/SYS-320-01/wiki/Assignment's)
 * Assessment Prep: 
