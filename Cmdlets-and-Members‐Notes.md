@@ -2,19 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>PowerShell Cmdlets and Members</h1>
 <p><strong>Course:</strong> CSI-230/SYS-320 - Linux/Unix Programming, Automation and Scripting</p>
-<h2>Table of Contents</h2>
-<ul>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#powershell-cmdlets">PowerShell Cmdlets</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#properties-and-members">Properties and Members</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#extended-properties">Extended Properties</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#methods">Methods</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#where-object">Where-Object</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#custom-output">Custom Output</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#powershell-switches">PowerShell Switches</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#help-system">Help System</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#quick-reference">Quick Reference</a></li>
-</ul>
-<hr>
 <h2>PowerShell Cmdlets</h2>
 <p>Cmdlets are native PowerShell commands that return .NET objects using <strong>Verb-Noun</strong> naming.</p>
 <pre><code class="language-powershell">Get-Process     # Get running processes
