@@ -2,17 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Introduction to Bash and PowerShell</h1>
 <p><strong>Course:</strong> CSI-230/SYS-320 - Linux/Unix Programming, Automation and Scripting</p>
-<h2>Table of Contents</h2>
-<ul>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#course-overview">Course Overview</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#operating-systems-review">Operating Systems Review</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#linux-and-bash">Linux and Bash</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#windows-and-powershell">Windows and PowerShell</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#powershell-basics">PowerShell Basics</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#execution-policies">Execution Policies</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#quick-reference">Quick Reference</a></li>
-</ul>
-<hr>
 <h2>Course Overview</h2>
 <p><strong>Objective:</strong> Automate systems administration using PowerShell and Bash scripting.</p>
 <p><strong>Focus:</strong> Process monitoring, connectivity testing, cross-platform automation.</p>
