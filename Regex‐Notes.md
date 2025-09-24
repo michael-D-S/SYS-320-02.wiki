@@ -2,19 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>PowerShell Regular Expressions (Regex)</h1>
 <p><strong>Course:</strong> CSI-230/SYS-320 - Linux/Unix Programming, Automation and Scripting</p>
-<h2>Table of Contents</h2>
-<ul>
-<li><a href="https://claude.ai/chat/18c61ac0-4092-4e38-bcd9-9d345ae5bb25#what-is-regex">What is Regex</a></li>
-<li><a href="https://claude.ai/chat/18c61ac0-4092-4e38-bcd9-9d345ae5bb25#powershell-regex-operators">PowerShell Regex Operators</a></li>
-<li><a href="https://claude.ai/chat/18c61ac0-4092-4e38-bcd9-9d345ae5bb25#basic-regex-patterns">Basic Regex Patterns</a></li>
-<li><a href="https://claude.ai/chat/18c61ac0-4092-4e38-bcd9-9d345ae5bb25#character-classes-and-quantifiers">Character Classes and Quantifiers</a></li>
-<li><a href="https://claude.ai/chat/18c61ac0-4092-4e38-bcd9-9d345ae5bb25#anchors-and-boundaries">Anchors and Boundaries</a></li>
-<li><a href="https://claude.ai/chat/18c61ac0-4092-4e38-bcd9-9d345ae5bb25#groups-and-capturing">Groups and Capturing</a></li>
-<li><a href="https://claude.ai/chat/18c61ac0-4092-4e38-bcd9-9d345ae5bb25#practical-examples">Practical Examples</a></li>
-<li><a href="https://claude.ai/chat/18c61ac0-4092-4e38-bcd9-9d345ae5bb25#advanced-regex-operations">Advanced Regex Operations</a></li>
-<li><a href="https://claude.ai/chat/18c61ac0-4092-4e38-bcd9-9d345ae5bb25#quick-reference">Quick Reference</a></li>
-</ul>
-<hr>
 <h2>What is Regex</h2>
 <p><strong>Regular Expressions (Regex)</strong> are powerful pattern-matching tools for searching, validating, and manipulating text.</p>
 <p><strong>Use Cases:</strong></p>
