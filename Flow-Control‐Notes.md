@@ -2,14 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>PowerShell Flow Control</h1>
 <p><strong>Course:</strong> CSI-230/SYS-320 - Linux/Unix Programming, Automation and Scripting</p>
-<h2>Table of Contents</h2>
-<ul>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#ifelse-and-switch-statements">If/Else and Switch Statements</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#arrays">Arrays</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#functions">Functions</a></li>
-<li><a href="https://claude.ai/chat/718f34d0-71ba-4bdb-b2c4-c4f36b2136c1#quick-reference">Quick Reference</a></li>
-</ul>
-<hr>
 <h2>If/Else and Switch Statements</h2>
 <h3>Basic If/Else Syntax</h3>
 <pre><code class="language-powershell">if($age -gt 18) {
