@@ -7,3 +7,4 @@ Home of notes
 * [File Content](https://github.com/michael-D-S/SYS-320-02/wiki/File-Content%E2%80%90Notes)
 * [Regex](https://github.com/michael-D-S/SYS-320-02/wiki/Regex%E2%80%90Notes)
 * [Web Scraping](https://github.com/michael-D-S/SYS-320-02/wiki/Web-Scraping%E2%80%90Notes)
+* [Scripting Regex](https://github.com/michael-D-S/SYS-320-02/wiki/Scraping-Regex%E2%80%90Notes)
