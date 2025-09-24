@@ -2,16 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>PowerShell File Content</h1>
 <p><strong>Course:</strong> CSI-230/SYS-320 - Linux/Unix Programming, Automation and Scripting</p>
-<h2>Table of Contents</h2>
-<ul>
-<li><a href="https://claude.ai/chat/31b2e7fd-984b-4d2e-bdc8-34aab6a7f525#get-content">Get-Content</a></li>
-<li><a href="https://claude.ai/chat/31b2e7fd-984b-4d2e-bdc8-34aab6a7f525#select-string">Select-String</a></li>
-<li><a href="https://claude.ai/chat/31b2e7fd-984b-4d2e-bdc8-34aab6a7f525#select-string-with--notmatch">Select-String with -NotMatch</a></li>
-<li><a href="https://claude.ai/chat/31b2e7fd-984b-4d2e-bdc8-34aab6a7f525#string-object-functions">String Object Functions</a></li>
-<li><a href="https://claude.ai/chat/31b2e7fd-984b-4d2e-bdc8-34aab6a7f525#apache-log-parsing">Apache Log Parsing</a></li>
-<li><a href="https://claude.ai/chat/31b2e7fd-984b-4d2e-bdc8-34aab6a7f525#quick-reference">Quick Reference</a></li>
-</ul>
-<hr>
 <h2>Get-Content</h2>
 <p>The <code>Get-Content</code> cmdlet reads file content line by line (PowerShell equivalent to <code>cat</code> or <code>echo</code>).</p>
 <pre><code class="language-powershell">Get-Content "C:\logs\access.log"           # Read entire file
